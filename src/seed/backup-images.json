@@ -1,0 +1,412 @@
+[
+  {
+    "_id": "6af8e03403a07c5066fb0cc2",
+    "sku": "VB-SB4T-20W50",
+    "name": "Súper Bike 4T SAE 20W-50 Vabel",
+    "image": "",
+    "images": [
+      "/products/vabel-super-bike-20w50-rojo.jpg",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Super-Bike-4T-Vavel.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Aceite-Super-Bike-4T-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6af8e03403a07c5066fb0cc3",
+    "sku": "VB-LUB-100ML",
+    "name": "Vabel Lub — Lubri Bike Cadena (100 ml)",
+    "image": "",
+    "images": [
+      "/products/vabel-lubri-bike-dark.jpg",
+      "/products/vabel-lubri-bike-red.jpg",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Lubricante-Cadena-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6af8e03403a07c5066fb0cc4",
+    "sku": "VB-VIS-ANTI",
+    "name": "Vabel Bike Visión Antiempañante",
+    "image": "",
+    "images": [
+      "/products/vabel-vision-antiempanante.jpg"
+    ]
+  },
+  {
+    "_id": "6af8e03403a07c5066fb0cc5",
+    "sku": "VB-FRESH-5EN1",
+    "name": "Vabel Fresh Desinfectante para Cascos",
+    "image": "/products/vabel-fresh-cascos.jpg",
+    "images": [
+      "/products/vabel-fresh-cascos.jpg"
+    ]
+  },
+  {
+    "_id": "6af8e03403a07c5066fb0cc6",
+    "sku": "MOT-7100-10W40",
+    "name": "Motul 7100 4T 10W-40 Sintético",
+    "image": "",
+    "images": [
+      "/products/vabel-super-bike-4t-20w50.jpg"
+    ]
+  },
+  {
+    "_id": "6af8e03403a07c5066fb0cc7",
+    "sku": "BAJ-KIT-NS200",
+    "name": "Kit de Arrastre Reforzado 428H",
+    "image": "",
+    "images": [
+      "/products/vabel-lubri-bike-red.jpg"
+    ]
+  },
+  {
+    "_id": "6afb3735f442b7906d7ac3ee",
+    "sku": "CHC-626",
+    "name": "mobil aceite  sintético",
+    "image": "https://i.pinimg.com/1200x/b1/48/e6/b148e689696fbbc776af2e636be5982f.jpg",
+    "images": [
+      "https://i.pinimg.com/1200x/b1/48/e6/b148e689696fbbc776af2e636be5982f.jpg"
+    ]
+  },
+  {
+    "_id": "6afb3c58f442b7906d7ac43a",
+    "sku": "22909-H",
+    "name": "terpel",
+    "image": "https://distribuidoraherca.com/wp-content/uploads/2026/05/794c652fc0ff-20W50-MULTIGRADO-1.jpg",
+    "images": [
+      "https://distribuidoraherca.com/wp-content/uploads/2026/05/794c652fc0ff-20W50-MULTIGRADO-1.jpg"
+    ]
+  },
+  {
+    "_id": "6b026bfc948408e77ea8bd26",
+    "sku": "IND-HID-AW68",
+    "name": "Hidráulico ISO 68 Ámbar Vabel",
+    "image": "",
+    "images": [
+      "/products/vabel-hidraulico-iso68-ambar.jpg",
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Iso-ambar-68-vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b02747e948408e77ea8bd2b",
+    "sku": "VB-SB4T-10W40",
+    "name": "Súper Bike 4T Semi SAE 10W-40 Vabel",
+    "image": "",
+    "images": [
+      "/products/vabel-super-bike-10w40-amarillo.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd2c",
+    "sku": "VB-HID-68-ROJO",
+    "name": "Hidráulico ISO 68 Rojo Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Hidraulico-Iso-68.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd2d",
+    "sku": "VB-HID-ECO",
+    "name": "Hidráulico Línea ECO ISO 32 / 46 / 68 Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Hidraulico-32-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd2e",
+    "sku": "VB-MULTI-20W50",
+    "name": "Aceite Multigrado SAE 20W-50 / 15W-40 Mineral Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Aceite-20w-50-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd2f",
+    "sku": "VB-GRS-MULTI",
+    "name": "Grasa Multipropósito Azul y Roja (Chasis) Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Grasa-Multiproposito-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd30",
+    "sku": "VB-REF-IND",
+    "name": "Refrigerante Industrial Vabel (Garrafa)",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Garrafa-Refrigerante-vabel.webp",
+      "/products/vabel-refrigerantes-guia.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd31",
+    "sku": "SHL-TEL-ISO",
+    "name": "Hidráulico Shell Tellus ISO 32 / 46 / 68",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Hidraulico-ISO-shell.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd32",
+    "sku": "SHL-SPX-VAL",
+    "name": "Shell Spirax Valvulinas 80W-90 / 85W-140",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Valbulinas-Shell.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd33",
+    "sku": "SHL-AERO-GRS",
+    "name": "Grasa AeroShell Industrial",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Grasa-aero-shell.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd34",
+    "sku": "MOB-SHC-629",
+    "name": "Mobil SHC 629 — Engranajes y Rodamientos Sintético",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Mobil-shc.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd35",
+    "sku": "MOB-VAC-NO2",
+    "name": "Mobil Vactra Oil No. 2 (Way Oil)",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Mobil-vactra-Oil.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd36",
+    "sku": "CHV-RGL-RO",
+    "name": "Chevron Regal R&O ISO 32 / 46 / 68",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Chevron-Regal.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd37",
+    "sku": "CHV-RND-HD",
+    "name": "Chevron Rando HD ISO 32 / 46 / 68",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Hidraulico-Chevron.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd38",
+    "sku": "MOB-DLV-15W40",
+    "name": "Mobil Delvac 15W-40 (1350 / Flotas Diésel)",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Mobil-Delvac-15W-40.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Movil-Delvac-15W-40-modern.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd39",
+    "sku": "SHL-RIM-R3X",
+    "name": "Shell Rimula R3 X / Spirax Diésel Pesado",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/pesado/shell.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3a",
+    "sku": "TEX-URSA-15W40",
+    "name": "Texaco Ursa Super Plus Diésel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/pesado/texaco.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3b",
+    "sku": "CAS-TEC-DSL",
+    "name": "Castrol Tection / RX Visco Diésel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/pesado/castrol.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3c",
+    "sku": "VB-SCAR-20W50",
+    "name": "Super Car SAE 20W-50 API SL Vabel",
+    "image": "",
+    "images": [
+      "/products/vabel-super-car-20w50-azul.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3d",
+    "sku": "SHL-HLX-SYN",
+    "name": "Shell Helix Ultra 5W-30 / 5W-40 / HX7 10W-30",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/liviano/shell-helix.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3e",
+    "sku": "ELF-EVO-1L",
+    "name": "Elf Evolution 5W-40 / 10W-40 / 15W-40",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/liviano/aceite-Elf.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd3f",
+    "sku": "MTC-SYN-5W30",
+    "name": "Motorcraft 5W-20 / 5W-30 Full Synthetic y Mercon V",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/liviano/aceite-motorcraft.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd40",
+    "sku": "KIX-G1-SYN",
+    "name": "Kixx G1 5W-30 / 20W-50 y HD1",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/liviano/Aceite-kixx.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd41",
+    "sku": "LUB-FRZ-COOL",
+    "name": "Lubristone / Freezetone Refrigerante Radiador",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/liviano/lubristone.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd42",
+    "sku": "VB-ROCKET-EP",
+    "name": "Rocket Antihumo y Extrema Presión Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/industrial/Antihumo-Extrema-Presion-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd43",
+    "sku": "VB-SB2T-JASOFB",
+    "name": "Aceite Vabel Super Bike 2T (1 L / Pinta)",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Aceite-2T-Vabel.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Aceite-2T-Vabel-Rojo.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Aceite-2T-Pinta-Vabel.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd44",
+    "sku": "VB-FRN-DOT34",
+    "name": "Líquido de Frenos DOT 3 y DOT 4 Vabel",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Liquido-Frenos-DOT4.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Liquido-Frenos-DOT3.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Liquido-Frenos-DOT4-Rojo.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd45",
+    "sku": "VB-VAL-SCT",
+    "name": "Valvulina Scooter Vabel y Agua para Baterías",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Valvulina-2T-Vabel.webp",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/Agua-Demineralizada-y-con-Acido.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd46",
+    "sku": "YAM-4T-1L",
+    "name": "Yamalube 4T Original Yamaha",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/yamalube.webp"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd47",
+    "sku": "SHL-ADV-10W40",
+    "name": "Shell Advance Ultra / AX7 4T 10W-40",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/shell-advance.jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd48",
+    "sku": "MOB-R4T-10W40",
+    "name": "Mobil 1 Racing 4T 10W-40 / Super Moto",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/motos (4).jpg",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/motos (5).jpg"
+    ]
+  },
+  {
+    "_id": "6b03ad9c948408e77ea8bd49",
+    "sku": "CHV-HAV-MOTO",
+    "name": "Chevron Havoline 4T 20W-50 y 2T",
+    "image": "",
+    "images": [
+      "https://distribuidorlubricantes.com/images/portafolio/motos/chevron-havoline4t.jpg",
+      "https://distribuidorlubricantes.com/images/portafolio/motos/chevron-havoline2t.jpg"
+    ]
+  },
+  {
+    "_id": "6b185cf91005056d0c5e3c7e",
+    "sku": "IND-ENG-220",
+    "name": "Lubricante Engranajes Industriales EP 220",
+    "image": "",
+    "images": [
+      "/products/vabel-lubri-bike-dark.jpg"
+    ]
+  },
+  {
+    "_id": "6b185cf91005056d0c5e3c7f",
+    "sku": "IND-GRS-EP2",
+    "name": "Grasa Complejo de Litio EP-2 Alta Temp",
+    "image": "",
+    "images": [
+      "/products/vabel-lubri-bike-red.jpg"
+    ]
+  },
+  {
+    "_id": "6b185cf91005056d0c5e3c80",
+    "sku": "FLT-DSL-15W40",
+    "name": "Diésel Pesado 15W-40 API CK-4",
+    "image": "",
+    "images": [
+      "/products/vabel-super-bike-4t-20w50.jpg"
+    ]
+  },
+  {
+    "_id": "6b185cf91005056d0c5e3c81",
+    "sku": "AUT-SYN-5W30",
+    "name": "Full Sintético 5W-30 API SP / ILSAC GF-6A",
+    "image": "",
+    "images": [
+      "/products/vabel-lubri-bike-dark.jpg"
+    ]
+  }
+]

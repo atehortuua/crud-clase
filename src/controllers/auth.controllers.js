@@ -36,39 +36,36 @@ export const registerUser = async (req, res) => {
         if (existingUser)
             return res.status(400).json({ message: "El correo ya está registrado" });
 
-        const token = jwt.sign({ email }, process.env.JWT_SECRET, {
-            expiresIn: "24h",
-        });
-
-        
-        const verificationTokenLink = `https://front-end-lake-five.vercel.app/verify/${token}`;
-
-
-         const saltRounds = 10; //entre mas alto seguro 
-        const hashPasword = await bcrypt.hash(password, saltRounds);
+        const hashPasword = await bcrypt.hash(password, 10);
 
         const newUser = new UserModel({
             name,
             email,
-            password : hashPasword ,
-          
+            password: hashPasword,
+            role: "cliente",
+            verified: true,
         });
 
         await newUser.save();
 
-        await transporter.sendMail({
-            from: `"Verificación" <${process.env.EMAIL_USER}>`,
-            to: email,
-            subject: "Verifica tu cuenta",
-            html: `
-                <p>Hola ${name}, gracias por registrarte en Burguer Master 🍔.</p>
-                <p>Para verificar tu cuenta, haz clic aquí:</p>
-                <a href="${verificationTokenLink}">click Aqui</a>
-            `,
+        const token = createToken({
+            id: newUser._id,
+            email: newUser.email,
+            role: newUser.role,
+            verified: true,
         });
 
-        res.status(200).json({
-            message: "Usuario registrado. Revisa tu correo para verificar tu cuenta.",
+        res.status(201).json({
+            ok: true,
+            message: "Usuario registrado con éxito.",
+            token,
+            role: newUser.role,
+            user: {
+                _id: newUser._id,
+                name: newUser.name,
+                email: newUser.email,
+                role: newUser.role,
+            },
         });
 
     } catch (error) {
@@ -87,9 +84,6 @@ export async function login (req, res){
         if(!userFound){
             return res.status(404).json ({ok:false,msg:"correo no registrado"});
         }
-        if(!userFound.verified){
-            return res.status(403).json({ok: false, msg : 'verifica tu cuenta primero'})
-        }
 
         const isValid = await bcrypt.compare(password, userFound.password);
 
@@ -97,7 +91,12 @@ export async function login (req, res){
           return res.status(400).json({ok: false , msg : "contraseña incorrecta"});  
         }
 
-        const token = createToken({ id: userFound._id, email: userFound.email, verified : userFound.verified });
+        const token = createToken({
+          id: userFound._id,
+          email: userFound.email,
+          role: userFound.role,
+          verified: true,
+        });
 
         res.status(200).json({
           ok: true,
@@ -106,7 +105,8 @@ export async function login (req, res){
           user: {
             _id: userFound._id,
             name: userFound.name,
-            email: userFound.email
+            email: userFound.email,
+            role: userFound.role,
           }
         });
 

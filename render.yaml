@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: vabel-lubricantes-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
